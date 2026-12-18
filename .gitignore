@@ -1,0 +1,7 @@
+# build output
+/dist/
+*.exe
+
+# local logs / temp
+*.log
+*.tmp
